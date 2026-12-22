@@ -1,17 +1,21 @@
-# Logical Programs
+# 🧩 Logical Programs
 
-This package contains short Java exercises focused on number-based logic and problem solving.
+<sub>CORE JAVA · NUMBER LOGIC & PROBLEM SOLVING</sub>
+
+This package contains short programs that turn arithmetic requirements into step-by-step Java logic.
 
 ## Programs
-
 - [DigitCount.java](DigitCount.java)
 - [ElectricityBill.java](ElectricityBill.java)
 - [Factorial.java](Factorial.java)
 - [NaturalNumbersSum.java](NaturalNumbersSum.java)
 - [SumofDigits.java](SumofDigits.java)
 
-## Learning Focus
+## Practice represented
+- Counting digits
+- Calculating factorials
+- Finding sums of natural numbers
+- Extracting and adding digits
+- Applying calculations to an electricity-bill scenario
 
-Practice breaking a problem into steps, choosing conditions and loops, and translating a mathematical idea into Java code.
-
-[Back to Core Java](../../../README.md)
+[← Repository Home](../../../README.md)
