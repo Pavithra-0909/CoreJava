@@ -1,9 +1,10 @@
-# DSA and Java Practice
+# 🧠 DSA and Java Practice
 
-This package groups data-structure practice and Java concept exercises under one learning area.
+<sub>DATA STRUCTURES · CORE JAVA CONCEPT EXERCISES</sub>
+
+This package collects focused examples that connect Java fundamentals with data-structure and object-oriented practice.
 
 ## Subpackages
-
 - [Abstraction](abstraction/README.md)
 - [ArrayLists](arraylists/README.md)
 - [Arrays](arrays/README.md)
@@ -13,8 +14,9 @@ This package groups data-structure practice and Java concept exercises under one
 - [Scanner Demo](scannerdemo/README.md)
 - [String Methods](stringmethods/README.md)
 
-## Learning Focus
+## Practice represented
+The source files include array operations, List/Set/Map demonstrations, methods, scanner input, exception-handling examples, and scenario-based abstraction and interface exercises.
 
-The examples provide practice with arrays, collection implementations, methods, exception handling, abstraction, and interfaces. Explore each folder for its individual Java classes.
+Open each subpackage README for its individual program list and details.
 
-[Back to Core Java](../../../README.md)
+[← Repository Home](../../../README.md)
