@@ -1,29 +1,20 @@
 # 🎭 Polymorphism
 
-<sub>OBJECT-ORIENTED JAVA · ONE TYPE, DIFFERENT BEHAVIOR</sub>
+<sub>OBJECT-ORIENTED JAVA · OVERLOADING & OVERRIDING PRACTICE</sub>
 
-Polymorphism means many forms. In Java, it allows a common method name or parent type to work with different implementations, making code more flexible.
+This package contains small domain-based exercises for exploring how related objects can expose common operations with different behavior.
 
-## 🧠 Understand the concept
-Two important forms are compile-time polymorphism, commonly demonstrated through method overloading, and runtime polymorphism, commonly demonstrated through method overriding and dynamic method dispatch.
+## Scenario exercises
+- Banking — [BankAccount.java](BankAccount.java), [BankAccountMain.java](BankAccountMain.java)
+- Electricity billing — [ElectricityBill.java](ElectricityBill.java), [ElectricityBillMain.java](ElectricityBillMain.java)
+- Movie ticket booking — [MovieTicket.java](MovieTicket.java), [MovieTicketBookingSystem.java](MovieTicketBookingSystem.java)
+- Products — [Product.java](Product.java), [ProductMain.java](ProductMain.java)
+- Students — [Student.java](Student.java), [StudentMain.java](StudentMain.java)
 
-## 📚 Scenario exercises
-- [BankAccount.java](BankAccount.java) and [BankAccountMain.java](BankAccountMain.java)
-- [ElectricityBill.java](ElectricityBill.java) and [ElectricityBillMain.java](ElectricityBillMain.java)
-- [MovieTicket.java](MovieTicket.java) and [MovieTicketBookingSystem.java](MovieTicketBookingSystem.java)
-- [Product.java](Product.java) and [ProductMain.java](ProductMain.java)
-- [Student.java](Student.java) and [StudentMain.java](StudentMain.java)
-
-## 🎯 What this topic helps you learn
-- Understand the idea of one name with different forms.
-- Identify overloading and overriding examples.
-- Work with parent references and child objects.
-- Understand how the selected implementation can depend on the actual object.
-
-## ✅ Learning checklist
-- [ ] Explain polymorphism with a simple example.
-- [ ] Distinguish overloading from overriding.
-- [ ] Identify a parent reference and child object.
-- [ ] Trace which overridden method is called.
+## Concepts represented
+- Method overloading and method overriding
+- Parent references and child objects
+- Different implementations behind a common method or type
+- Main classes for running each example
 
 [← Repository Home](../../../README.md)
