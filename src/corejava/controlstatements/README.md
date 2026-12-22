@@ -1,19 +1,19 @@
-# Control Statements
+# 🎛️ Control Statements
 
-This package contains small programs for practicing Java control flow and decision-making.
+<sub>CORE JAVA · DECISION-MAKING PROGRAMS</sub>
+
+This package groups short programs that practise conditional execution and basic control flow.
 
 ## Programs
-
 - [CharacterTYpe.java](CharacterTYpe.java)
 - [ConditionalStatements.java](ConditionalStatements.java)
 - [GradeCalculator.java](GradeCalculator.java)
 - [Swapping.java](Swapping.java)
 - [WeekDays.java](WeekDays.java)
 
-## Learning Focus
+## Practice represented
+- Evaluating conditions and selecting an execution path
+- Working with character and grade decisions
+- Applying conditional logic to simple input-based problems
 
-- Conditional execution
-- Choosing program paths based on input or values
-- Building confidence with basic control-flow logic
-
-[Back to Core Java](../../../README.md)
+[← Repository Home](../../../README.md)
