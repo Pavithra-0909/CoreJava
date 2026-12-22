@@ -82,8 +82,8 @@ CoreJava/
 │       ├── polymorphism/
 │       ├── abstraction/
 │       ├── interfaces/
-│       ├── exception-handling/
-│       ├── collections-practice/
+│       ├── assignments/exceptionhandling/
+│       ├── collectionspractice/
 │       ├── multithreading/
 │       ├── dsa/
 │       ├── practice/
