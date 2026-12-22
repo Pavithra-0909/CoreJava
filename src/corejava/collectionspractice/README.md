@@ -1,28 +1,19 @@
 # 🧺 Collections Practice
 
-<sub>JAVA COLLECTIONS · DYNAMIC DATA STORAGE</sub>
+<sub>JAVA COLLECTIONS · LIST-BASED EXAMPLES</sub>
 
-The Java Collections Framework provides interfaces and classes for storing and working with groups of objects. This folder contains introductory List-based practice.
+This package currently contains two introductory programs that demonstrate storing and managing groups of objects with Java Lists.
 
-## 🧠 Understand the concept
-A collection can manage multiple objects as one group. An ArrayList is a resizable list implementation that supports indexed access and common operations such as adding, retrieving, updating, and removing elements.
+## Implemented programs
 
-## 📚 Programs
-- [ListDemo.java](ListDemo.java) — basic List demonstration.
-- [StudentManagementSystemUsingList.java](StudentManagementSystemUsingList.java) — List-based student management practice.
+- [ListDemo.java](ListDemo.java) — a focused demonstration of List operations.
+- [StudentManagementSystemUsingList.java](StudentManagementSystemUsingList.java) — a student-management example using a List.
 
-## 🎯 What this topic helps you learn
-- Store multiple objects in a collection.
-- Add, retrieve, update, and remove elements.
-- Check collection size and contents.
-- Apply a List to a small management scenario.
-- Compare the behavior of arrays and resizable lists.
+## Concepts represented
+- List-based storage
+- Managing multiple objects in one collection
+- Applying a collection to a small management scenario
 
-## ✅ Learning checklist
-- [ ] Explain why a collection can be useful.
-- [ ] Create and use an ArrayList.
-- [ ] Add and retrieve elements.
-- [ ] Update and remove elements.
-- [ ] Iterate through a list.
+This section documents the examples currently present in the repository; it does not imply that every part of the Collections Framework has been covered.
 
 [← Repository Home](../../../README.md)
