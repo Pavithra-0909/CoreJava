@@ -1,14 +1,12 @@
-# Object Demonstrations
+# 🧱 Object Demonstrations
 
-This package contains small demonstrations related to Java objects and command-line execution.
+<sub>CORE JAVA · OBJECTS & COMMAND-LINE INPUT</sub>
 
-## Programs
+This package contains two focused examples:
 
-- [CommandLine.java](CommandLine.java)
-- [DemoObject.java](DemoObject.java)
+- [CommandLine.java](CommandLine.java) — demonstrates command-line argument handling.
+- [DemoObject.java](DemoObject.java) — demonstrates basic Java object usage.
 
-## Learning Focus
+These examples provide small, isolated practice with object creation and program input supplied at launch.
 
-Explore object-related behavior and basic command-line argument handling through focused examples.
-
-[Back to Core Java](../../../README.md)
+[← Repository Home](../../../README.md)
