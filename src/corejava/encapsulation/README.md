@@ -1,26 +1,24 @@
-# Encapsulation
+# 🔒 Encapsulation
 
-This package contains examples that organize data and related operations into Java classes. The filenames indicate practice scenarios involving banking, books, vehicles, food delivery, mobile recharge, and OTT subscriptions.
+<sub>OBJECT-ORIENTED JAVA · PROTECTING OBJECT STATE</sub>
 
-## Programs
+Encapsulation combines data and the methods that operate on that data inside a class. It also supports controlled access to an object's internal state.
 
-- [Bank.java](Bank.java)
-- [BankTransactions.java](BankTransactions.java)
-- [BooksOverdue.java](BooksOverdue.java)
-- [CalculateOverdue.java](CalculateOverdue.java)
-- [Car.java](Car.java)
-- [Cars.java](Cars.java)
-- [FoodDeliveryApp.java](FoodDeliveryApp.java)
-- [FoodDeliveryServices.java](FoodDeliveryServices.java)
-- [MobileRechargeServices.java](MobileRechargeServices.java)
-- [MobileRechargeSystem.java](MobileRechargeSystem.java)
-- [OTTSubcriptionDetails.java](OTTSubcriptionDetails.java)
-- [OTTSubscriptionPlatform.java](OTTSubscriptionPlatform.java)
+## 🧠 Understand the concept
+A common Java approach is to make fields private and provide public methods, such as getters and setters, to read or update values under defined rules.
 
-## Learning Focus
+## 📚 Scenario practice
+The source files are named around banking transactions, books and overdue calculations, cars, food delivery, mobile recharge, and OTT subscriptions.
 
-- Keeping data and operations together
-- Using classes to model real-world entities
-- Practicing controlled access to object data
+## 🎯 What this topic helps you learn
+- Group fields and related behavior in a class.
+- Control access to instance variables.
+- Use access modifiers.
+- Apply getters and setters where appropriate.
+- Validate values before changing object state.
+- Model real-world entities with classes.
 
-[Back to Core Java](../../../README.md)
+## 🧪 Practice challenge
+Choose one scenario and make its important fields private. Add methods that validate data before updating the object's state.
+
+[← Repository Home](../../../README.md)
