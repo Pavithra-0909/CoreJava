@@ -1,13 +1,14 @@
-# Operators
+# ➗ Operators
 
-This package contains a Java exercise for practicing arithmetic operators.
+<sub>CORE JAVA · ARITHMETIC EXPRESSIONS</sub>
 
-## Programs
+This package currently contains an arithmetic-operator exercise.
 
+## Program
 - [ArithematicOperators.java](ArithematicOperators.java)
 
-## Learning Focus
+## Practice represented
+- Using arithmetic operators in Java expressions
+- Evaluating calculations and observing their results
 
-Understand how operators are used to perform calculations and form expressions in Java.
-
-[Back to Core Java](../../../README.md)
+[← Repository Home](../../../README.md)
