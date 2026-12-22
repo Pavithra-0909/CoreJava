@@ -1,33 +1,29 @@
 # 🔤 Strings
 
-<sub>CORE JAVA · TEXT PROCESSING & LOGIC</sub>
+<sub>CORE JAVA · TEXT PROCESSING & STRING LOGIC</sub>
 
-A String represents a sequence of characters. String exercises help develop careful loop logic, character handling, comparison, searching, and transformation skills.
+This package contains character-level exercises, word-processing problems, and a separate demonstration of built-in String methods.
 
-## 🧠 Understand the concept
-Java String objects are immutable: operations that appear to modify a string generally produce a new String value rather than changing the original object.
+## Practice areas
 
-## 🎯 What this topic helps you learn
-- Access characters using indexes.
-- Count letters, digits, spaces, and special characters.
-- Identify vowels, consonants, and character cases.
-- Reverse strings and words.
-- Check palindrome and frequency conditions.
-- Use built-in String methods.
+| Area | Examples represented |
+|---|---|
+| Character analysis | Character frequency, uppercase/lowercase counts, vowels, consonants, digits, spaces, and special characters |
+| String transformation | Removing spaces or characters, replacing characters and substrings |
+| Reversal | Reversing a string and reversing words in a sentence |
+| String checks | Palindrome and first non-repeating character |
+| Word processing | Counting words and finding the longest word |
+| Built-in methods | [String Methods](stringmethods/README.md) |
 
-## 📚 Practice areas
-- [String Assignments](assignment/README.md) — character counting, reversal, palindrome, word processing, and transformations.
-- [String Methods](stringmethods/README.md) — built-in String operations.
+## Source folders
+- [String Assignments](assignment/README.md)
+- [String Methods](stringmethods/README.md)
 
-## 🧪 Suggested learning order
-Start with length and character access, continue with counting and case analysis, then practise reversal and palindrome logic, and finish with word-based problems.
-
-## ✅ Learning checklist
-- [ ] Explain String immutability.
-- [ ] Traverse a String using a loop.
-- [ ] Use charAt and length.
-- [ ] Compare strings correctly.
-- [ ] Solve a reversal and palindrome problem.
-- [ ] Explain when a built-in method is useful.
+## Concepts represented
+- Accessing characters by index
+- Traversing strings with loops
+- Counting and comparing characters
+- Reversing and transforming text
+- Applying built-in String methods
 
 [← Repository Home](../../../README.md)
