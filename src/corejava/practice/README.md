@@ -1,15 +1,18 @@
-# Additional Practice
+# 🧪 Additional OOP Practice
 
-This package contains extra object-oriented exercises and small domain-based examples.
+<sub>CORE JAVA · CONSTRUCTORS & DOMAIN MODELS</sub>
+
+This package keeps additional object-oriented exercises that complement the main topic folders.
 
 ## Subpackages
+- [Constructors](constructors/README.md) — employee and constructor-chaining examples.
+- [Insurance Policy](insurancepolicy/README.md) — health, life, and vehicle insurance classes with an insurance main program.
+- [OOP Banking](oop/README.md) — a banking account example.
 
-- [Constructors](constructors/README.md)
-- [Insurance Policy](insurancepolicy/README.md)
-- [OOP](oop/README.md)
+## Practice represented
+- Initializing objects with constructors
+- Reusing constructor logic
+- Modeling related entities with classes
+- Grouping domain-specific classes into a small application
 
-## Learning Focus
-
-Use these exercises to revisit constructors, constructor chaining, class relationships, and object-oriented modeling.
-
-[Back to Core Java](../../../README.md)
+[← Repository Home](../../../README.md)
