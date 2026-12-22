@@ -45,7 +45,7 @@ The following sections link directly to the guides and source folders in this re
 | 🧩 Abstraction | Abstract classes and scenario-based designs | [Abstraction](src/corejava/abstraction/README.md) |
 | 🔌 Interfaces | Common contracts and multiple service implementations | [Interfaces](src/corejava/interfaces/README.md) |
 | ⚠️ Exception Handling | try-catch, exception propagation, throw, throws, and custom exception scenarios | [Exception Assignments](src/corejava/assignments/exceptionhandling/README.md) |
-| 🧺 Collections Practice | List, Set, and Map demonstrations present in the repository | [Collections](src/corejava/collectionspractice/README.md) |
+| 🧺 Collections Practice | List examples and Set/Map demonstrations | [Collections](src/corejava/collectionspractice/README.md) · [DSA Collection Examples](src/corejava/dsa/arraylists/README.md) |
 | 🧵 Multithreading Practice | Thread examples and wait/notify coordination exercises | [Multithreading](src/corejava/multithreading/README.md) |
 | 🧠 DSA Practice | Array, list, method, string, and related exercises | [DSA](src/corejava/dsa/README.md) |
 
@@ -74,26 +74,32 @@ CoreJava/
 ├── src/
 │   ├── module-info.java
 │   └── corejava/
-│       ├── assignments/
+│       ├── abstraction/
 │       ├── arrays/
-│       ├── strings/
+│       ├── assignments/
+│       │   ├── arrays/
+│       │   ├── exceptionhandling/
+│       │   ├── inheritance/
+│       │   └── ... other assignment topics
+│       ├── atmsoftwaresystem/
+│       ├── collectionspractice/
+│       ├── controlstatements/
+│       ├── dsa/
 │       ├── encapsulation/
 │       ├── inheritance/
-│       ├── polymorphism/
-│       ├── abstraction/
 │       ├── interfaces/
-│       ├── assignments/exceptionhandling/
-│       ├── collectionspractice/
+│       ├── logicalprograms/
 │       ├── multithreading/
-│       ├── dsa/
+│       ├── objectdemo/
+│       ├── operators/
+│       ├── polymorphism/
 │       ├── practice/
+│       ├── strings/
 │       └── tasks/
 ├── .classpath
 ├── .project
 └── README.md
 ```
-
-*The package names in the actual source tree use Java package naming conventions (for example, `exceptionhandling` and `collectionspractice`).*
 
 ## 🛠️ Tools & Environment
 
