@@ -1,4 +1,4 @@
-# 🔢 Arrays
+﻿# 🔢 Arrays
 
 <sub>CORE JAVA · ARRAY LOGIC & SCENARIO PRACTICE</sub>
 
@@ -17,7 +17,7 @@ This package contains one-dimensional and two-dimensional array programs, number
 
 ## Additional array assignments
 
-The separate [Array Assignments](../assignments/arrays/README.md) package contains sorting, searching, minimum/maximum, missing-number, and sum/average exercises.
+The separate [Array Assignments](assignments/README.md) package contains sorting, searching, minimum/maximum, missing-number, and sum/average exercises.
 
 ## Concepts represented
 - Array declaration, initialization, indexing, and traversal

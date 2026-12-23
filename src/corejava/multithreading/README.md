@@ -1,4 +1,4 @@
-# ⚙️ Multithreading
+﻿# ⚙️ Multithreading
 
 <sub>CORE JAVA · THREAD EXECUTION & COORDINATION</sub>
 
@@ -6,7 +6,7 @@ This package contains an introductory thread demonstration and a restaurant-insp
 
 ## Programs
 - [MuthiThreadingDemo.java](MuthiThreadingDemo.java) — basic multithreading practice.
-- [Food Preparation and Serving](foodpreparationandserving/README.md) — scenario-based examples involving coordination between food preparation and serving.
+- [Food Preparation and Serving](foodpreparationandserving/) — scenario-based examples involving coordination between food preparation and serving.
 
 ## Concepts represented
 - Creating and starting threads

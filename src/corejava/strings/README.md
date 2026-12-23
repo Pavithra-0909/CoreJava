@@ -1,4 +1,4 @@
-# 🔤 Strings
+﻿# 🔤 Strings
 
 <sub>CORE JAVA · TEXT PROCESSING & STRING LOGIC</sub>
 
@@ -13,11 +13,11 @@ This package contains character-level exercises, word-processing problems, and a
 | Reversal | Reversing a string and reversing words in a sentence |
 | String checks | Palindrome and first non-repeating character |
 | Word processing | Counting words and finding the longest word |
-| Built-in methods | [String Methods](stringmethods/README.md) |
+| Built-in methods | [String Methods](stringmethods/) |
 
 ## Source folders
-- [String Assignments](assignment/README.md)
-- [String Methods](stringmethods/README.md)
+- [String Assignments](assignment/)
+- [String Methods](stringmethods/)
 
 ## Concepts represented
 - Accessing characters by index
