@@ -1,183 +1,132 @@
-<!-- Banner -->
+# ☕ CORE JAVA — MY PRACTICE REPOSITORY
+
+### Learning Java by writing code, solving problems, and building scenarios.
+
 <div align="center">
 
-# ☕ CORE JAVA
-### From Fundamentals to Problem Solving
+![Java 21](https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![Eclipse IDE](https://img.shields.io/badge/IDE-Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Core Java](https://img.shields.io/badge/Repository-Core%20Java-2563EB?style=for-the-badge)
+![Hands-on Practice](https://img.shields.io/badge/Style-Hands--on%20Practice-16A34A?style=for-the-badge)
 
-**A hands-on journey through Java concepts, coding practice, and real-world scenarios.**
-
-<p>
-  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/IDE-Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse"/>
-  <img src="https://img.shields.io/badge/Focus-Core%20Java-1F6FEB?style=for-the-badge" alt="Core Java"/>
-  <img src="https://img.shields.io/badge/Approach-Learn%20by%20Doing-16A34A?style=for-the-badge" alt="Learn by doing"/>
-</p>
-
-[Explore Topics](#-explore-the-learning-path) · [Practice Projects](#-scenario-based-practice) · [Repository Structure](#-how-the-repository-is-organized)
+[Explore Topics](#-topic-wise-practice) · [Scenario Programs](#-scenario-based-programs) · [Project Structure](#-repository-map)
 
 </div>
 
 ---
 
-## ✨ About This Repository
+## 👋 About This Repository
 
-Welcome to my **Core Java Practice Repository**!
+This repository brings together my **Core Java programs, topic-wise assignments, logic-building exercises, and scenario-based implementations** completed during my Java learning journey.
 
-This repository is a continuously growing collection of programs, assignments, logic-building exercises, and mini application scenarios created while learning Java. Instead of keeping everything in one place, the code is grouped by topic so each concept can be explored, practised, and revisited independently.
+I use this space to practise concepts by writing programs, testing different inputs, understanding errors, and applying object-oriented principles to familiar real-world examples.
 
-The goal is simple: **understand a concept, write code for it, solve problems with it, and apply it to a practical scenario.**
+> **My approach:** Learn a concept → Write a program → Test the logic → Improve through practice.
 
-> 💡 This is a learning repository. The examples are practice implementations intended to demonstrate Java concepts, not production-ready applications.
+The code is organized into packages so that related programs can be found and revisited easily. These are learning exercises and practice implementations, not production-ready applications.
 
-## 🎯 What This Repository Covers
+## 🧭 Topic-Wise Practice
 
-| Learning Area | Concepts and practice |
-|---|---|
-| 🟠 Fundamentals | Variables, data types, input, type casting, operators |
-| 🟡 Program Flow | Conditions, switch statements, loops, nested loops |
-| 🟢 Problem Solving | Number logic, arrays, patterns, strings |
-| 🔵 Object-Oriented Java | Classes, objects, constructors, encapsulation |
-| 🟣 OOP Principles | Inheritance, abstraction, interfaces, polymorphism |
-| 🔴 Error Handling | try-catch, throw, throws, custom exceptions |
-| 🧩 Core APIs | Collections practice and common utility methods |
-| ⚙️ Concurrency | Threads and coordination examples |
+The following sections link directly to the guides and source folders in this repository.
 
-## 🧭 Explore the Learning Path
-
-Follow the topics in a practical learning sequence. Each topic link opens its own guide with an introduction, key ideas, learning outcomes, and links to the programs.
-
-### 01 · Java Foundations
-
-| Topic | What you'll understand | Explore |
+| Area | What I Have Practised | Explore |
 |---|---|---|
-| Operators | How Java expressions calculate, compare, and combine values | [Operators](src/corejava/operators/README.md) |
-| Control Statements | How conditions guide program execution | [Control Statements](src/corejava/controlstatements/README.md) |
-| Logical Programs | How to convert a problem into step-by-step logic | [Logical Programs](src/corejava/logicalprograms/README.md) |
-| Methods & Objects | Reusable behavior and object demonstrations | [Object Demo](src/corejava/objectdemo/README.md) |
+| 🟠 Java Fundamentals | Variables, input, data types, type conversion, operators, and basic program structure | [Core Java Topic Index](src/corejava/README.md) |
+| 🟡 Control Flow | Conditional statements, logical conditions, switch cases, and loops | [Control Statements](src/corejava/fundamentals/controlstatements/README.md) · [Loop Assignments](src/corejava/fundamentals/loops/README.md) |
+| 🔢 Arrays | Array traversal, copying, searching, 2D arrays, jagged arrays, and patterns | [Arrays](src/corejava/arrays/README.md) · [Array Assignments](src/corejava/arrays/assignments/README.md) |
+| 🔤 Strings | Character counting, case checking, reversing, palindrome checks, and word processing | [Strings](src/corejava/strings/README.md) |
+| 🧱 Classes & Objects | Creating classes and objects, constructors, and constructor chaining | [Classes & Objects](src/corejava/oop/classesandobjects/README.md) · [Constructors](src/corejava/oop/constructors/README.md) |
+| 🔐 Encapsulation | Data protection, getters, setters, and class-based models | [Encapsulation](src/corejava/oop/encapsulation/README.md) |
+| 🧬 Inheritance | Parent-child relationships and specialized implementations | [Inheritance](src/corejava/oop/inheritance/README.md) |
+| 🎭 Polymorphism | Different implementations through common references | [Polymorphism](src/corejava/oop/polymorphism/README.md) |
+| 🧩 Abstraction | Abstract classes and scenario-based designs | [Abstraction](src/corejava/oop/abstraction/README.md) |
+| 🔌 Interfaces | Common contracts and multiple service implementations | [Interfaces](src/corejava/oop/interfaces/README.md) |
+| ⚠️ Exception Handling | try-catch, exception propagation, throw, throws, and custom exception scenarios | [Exception Assignments](src/corejava/exceptions/scenarios/README.md) |
+| 🧺 Collections | List-based collection examples and practice | [Collections](src/corejava/collections/README.md) |
+| 🧵 Multithreading | Thread examples and wait/notify coordination exercises | [Multithreading](src/corejava/multithreading/README.md) |
+| 🧠 DSA Practice | Array, list, method, string, and related exercises | [DSA](src/corejava/dsa/README.md) |
 
-### 02 · Core Programming Practice
+## 🚀 Scenario-Based Programs
 
-| Topic | What you'll practise | Explore |
+I have also applied Java concepts in small programs modeled around everyday systems.
+
+| Scenario | Practice Focus | Source |
 |---|---|---|
-| Arrays | Traversal, searching, sorting, 2D arrays, and patterns | [Arrays](src/corejava/arrays/README.md) |
-| Strings | Character analysis, transformations, and word-based problems | [Strings](src/corejava/strings/README.md) |
-| Topic-wise Assignments | Focused exercises from fundamentals through OOP and exceptions | [Assignments](src/corejava/assignments/README.md) |
-| DSA Practice | Arrays, lists, methods, and related Java exercises | [DSA](src/corejava/dsa/README.md) |
+| 🏧 ATM Software System | Account, user, and admin class modeling | [View Source](src/corejava/projects/atmsoftwaresystem/) |
+| 🏦 Banking Account Management | Account types and inheritance-based design | [View Source](src/corejava/oop/projects/bankingaccountmanagementsystem/) |
+| 📦 Product Inventory | Product validation, stock operations, and custom exceptions | [View Source](src/corejava/exceptions/scenarios/productinventorypractice/) |
+| 🍕 Online Food Delivery | Abstract behavior and restaurant-specific implementations | [View Source](src/corejava/oop/abstraction/onlinefooddeliverysystem/) |
+| 🎬 OTT Subscription Platform | Subscription plans and shared behavior | [View Source](src/corejava/oop/abstraction/ottvideostreamingplatform/) |
+| 🚕 Ride Booking Platform | Common ride behavior and ride categories | [View Source](src/corejava/oop/abstraction/ridebookingplatform/) |
+| 💳 Payment Gateway | Payment types and method implementations | [View Source](src/corejava/oop/interfaces/paymentgatewayintegration/) |
+| 🔔 Notification Services | Email, SMS, and WhatsApp service implementations | [View Source](src/corejava/oop/interfaces/notificationservice/) |
+| 🤖 AI Chatbot Platform | Chatbot roles and specialized classes | [View Source](src/corejava/projects/aichatbotplatform/) |
+| 🏥 Hospital Management | Hospital and patient-related class modeling | [View Source](src/corejava/projects/hospitalmanagementsystem/) |
+| 👩‍💻 Employee Management | Employee roles and class relationships | [View Source](src/corejava/projects/employeemanagementsystem/) |
 
-### 03 · Object-Oriented Programming
-
-| Topic | What you'll understand | Explore |
-|---|---|---|
-| Encapsulation | Keeping data and the operations on it together | [Encapsulation](src/corejava/encapsulation/README.md) |
-| Inheritance | Reusing and extending behavior through class relationships | [Inheritance](src/corejava/inheritance/README.md) |
-| Abstraction | Exposing essential behavior while hiding implementation details | [Abstraction](src/corejava/abstraction/README.md) |
-| Interfaces | Defining contracts that different classes can implement | [Interfaces](src/corejava/interfaces/README.md) |
-| Polymorphism | Working with one common type and different implementations | [Polymorphism](src/corejava/polymorphism/README.md) |
-| Additional OOP Practice | Applying object-oriented ideas in small scenarios | [Practice](src/corejava/practice/README.md) |
-
-### 04 · Beyond the Basics
-
-| Topic | What you'll practise | Explore |
-|---|---|---|
-| Exception Handling | Handling exceptional situations and defining custom exceptions | [Exception-handling assignments](src/corejava/assignments/README.md#exception-handling) |
-| Collections | Storing and working with groups of objects | [Collections Practice](src/corejava/collectionspractice/README.md) |
-| Multithreading | Concurrent execution and thread coordination | [Multithreading](src/corejava/multithreading/README.md) |
-
-## 🚀 Scenario-Based Practice
-
-Concepts become clearer when they are applied to familiar problems. This repository includes exercises and small class-based scenarios such as:
-
-| Practice Scenario | Concepts represented | Folder |
-|---|---|---|
-| 🏦 ATM Software System | Classes, objects, account and user modeling | [Open folder](src/corejava/atmsoftwaresystem/) |
-| 🛒 Product Inventory Management | Arrays of objects, validation, custom exceptions | [Open assignments](src/corejava/assignments/exceptionhandling/) |
-| 🍕 Online Food Delivery | Abstraction and specialized implementations | [Open example](src/corejava/abstraction/onlinefooddeliverysystem/) |
-| 🎬 OTT Subscription Platform | Abstraction and subscription types | [Open example](src/corejava/abstraction/ottvideostreamingplatform/) |
-| 🚕 Ride Booking Platform | Common ride behavior and specialized ride types | [Open example](src/corejava/abstraction/ridebookingplatform/) |
-| 💳 Banking Account Exercises | Classes, inheritance, and account-specific behavior | [Open assignments](src/corejava/assignments/bankingaccountmanagementsystem/) |
-| 🔔 Notification Services | Interfaces and multiple service implementations | [Open interfaces](src/corejava/interfaces/notificationservice/) |
-| 🤖 AI Chatbot Platform | Class design and specialized chatbot types | [Open task](src/corejava/tasks/aichatbotplatform/) |
-| 🏥 Hospital Management | Class relationships and application modeling | [Open task](src/corejava/tasks/hospitalmanagementsystem/) |
-| 👩‍💻 Employee Management | Employee roles and class relationships | [Open task](src/corejava/tasks/employeemanagementsystem/) |
-| 🍽️ Food Preparation & Serving | Threads, wait, and notify coordination | [Open example](src/corejava/multithreading/foodpreparationandserving/) |
-
-## 🗂️ How the Repository Is Organized
-
-The source code lives under `src/corejava`. Major topic folders contain their own `README.md` files. Scenario folders are kept close to the concept they demonstrate.
+## 🗂️ Repository Map
 
 ```text
 CoreJava/
-├── README.md
-└── src/
-    ├── module-info.java
-    └── corejava/
-        ├── abstraction/
-        ├── arrays/
-        ├── assignments/
-        ├── atmsoftwaresystem/
-        ├── collectionspractice/
-        ├── controlstatements/
-        ├── dsa/
-        ├── encapsulation/
-        ├── inheritance/
-        ├── interfaces/
-        ├── logicalprograms/
-        ├── multithreading/
-        ├── objectdemo/
-        ├── operators/
-        ├── polymorphism/
-        ├── practice/
-        ├── strings/
-        └── tasks/
+├── src/
+│   ├── module-info.java
+│   └── corejava/
+│       ├── fundamentals/
+│       │   ├── controlstatements/
+│       │   ├── logicalprograms/
+│       │   ├── loops/
+│       │   ├── methods/
+│       │   ├── operators/
+│       │   └── variables/
+│       ├── arrays/
+│       │   ├── assignments/
+│       │   └── patterns/
+│       ├── strings/
+│       ├── collections/
+│       ├── exceptions/
+│       │   └── scenarios/
+│       ├── oop/
+│       │   ├── abstraction/
+│       │   ├── classesandobjects/
+│       │   ├── constructors/
+│       │   ├── encapsulation/
+│       │   ├── inheritance/
+│       │   ├── interfaces/
+│       │   ├── polymorphism/
+│       │   └── projects/
+│       ├── multithreading/
+│       ├── dsa/
+│       └── projects/
+├── .classpath
+├── .project
+└── README.md
 ```
 
-Each topic guide is designed to answer four questions:
-
-1. **What is the concept?**
-2. **Why is it useful in Java?**
-3. **What should I learn or practise?**
-4. **Which source files demonstrate it?**
-
-## 💻 Tech & Tools
+## 🛠️ Tools & Environment
 
 - **Language:** Java
-- **Java version used for practice:** Java 21
-- **IDE:** Eclipse IDE
-- **Version control:** Git and GitHub
+- **JDK:** Java 21
+- **IDE:** Eclipse IDE for Enterprise Java and Web Developers
+- **Version Control:** Git and GitHub
 
-## ▶️ Run the Programs
+## ▶️ Running a Program in Eclipse
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Pavithra-0909/CoreJava.git
-   ```
-2. Open Eclipse and import the folder as an existing Java project.
-3. Browse to `src/corejava` and open the topic you want to practise.
-4. Run an individual class that contains a `main` method.
-5. For multi-class examples, run the designated main class in that scenario folder.
+1. Clone or import this repository as an existing Eclipse project.
+2. Make sure the project uses a Java 21 JDK.
+3. In Package Explorer, expand `src` and open the required package.
+4. Open a class that contains a `main()` method.
+5. Right-click the file and select **Run As → Java Application**.
 
-> Some folders contain independent exercises, while others contain multiple classes that belong to one scenario. Run the appropriate entry-point class for each example.
+## 🌱 What This Repository Represents
 
-## 🌱 Learning Philosophy
+This repository is a record of my hands-on practice: the programs I have written, the logic I have worked through, and the Java scenarios I have implemented.
 
-- Learn the purpose of a concept before memorising syntax.
-- Practise with small programs before combining concepts.
-- Use scenario-based exercises to connect theory with application design.
-- Revisit earlier programs and improve problem-solving step by step.
-- Keep the repository growing as new concepts are learned.
-
-## 🔮 Ongoing Progress
-
-This repository evolves alongside my Java learning journey. New exercises, improved explanations, and additional scenario-based programs will be added as I practise more concepts.
+I continue to add, revisit, and improve these exercises as I strengthen my programming fundamentals.
 
 ---
 
 <div align="center">
 
-### ⭐ Learn · Practise · Understand · Build
-
-**Every program is a step towards stronger problem-solving skills.**
-
-Made with ☕ and consistent practice.
+**One concept at a time. One program at a time. Better logic every day.** ☕
 
 </div>

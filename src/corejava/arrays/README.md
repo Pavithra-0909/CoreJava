@@ -1,43 +1,28 @@
-# 🔢 Arrays
+﻿# 🔢 Arrays
 
-<sub>CORE JAVA · DATA STORAGE & ITERATION</sub>
+<sub>CORE JAVA · ARRAY LOGIC & SCENARIO PRACTICE</sub>
 
-Arrays store multiple values of the same data type under one variable name. Each element is accessed through a zero-based index, making arrays useful for storing, traversing, searching, and transforming data.
+This package contains one-dimensional and two-dimensional array programs, number exercises, rearrangement logic, and small scenario-based implementations.
 
-## 🧠 Understand the concept
-An array has a fixed length after it is created. Its elements occupy indexed positions from zero to length minus one.
+## Programs in this package
 
-## 🎯 What this topic helps you learn
-- Declare, create, initialize, and access arrays.
-- Traverse elements using loops.
-- Search for values and compare elements.
-- Copy arrays and rearrange their contents.
-- Work with two-dimensional and jagged arrays.
-- Apply array logic to small scenarios.
-
-## 📚 Practice map
-
-| Practice area | Programs |
+| Practice area | Implemented programs |
 |---|---|
-| Basic operations | [CopyofArrays.java](CopyofArrays.java), [EvenorOdd.java](EvenorOdd.java), [UniqueNumber.java](UniqueNumber.java) |
-| Number logic | [FibonacciSeries.java](FibonacciSeries.java), [PrimeNumber.java](PrimeNumber.java) |
-| Rearrangement | [MoveZerosFront.java](MoveZerosFront.java) |
-| 2D arrays | [TwoDimensionalArray.java](TwoDimensionalArray.java), [Sumof2DArray.java](Sumof2DArray.java), [ColumnSum.java](ColumnSum.java), [SumofprimaryDiagonalElements.java](SumofprimaryDiagonalElements.java), [JaggedArray.java](JaggedArray.java) |
-| Scenario practice | [MovieTicketsBooking.java](MovieTicketsBooking.java), [RockPaperScissorGame.java](RockPaperScissorGame.java) |
-| Patterns | [Patterns guide](patterns/README.md) |
+| Basic array operations | `CopyofArrays`, `EvenorOdd`, `UniqueNumber` |
+| Number logic | `FibonacciSeries`, `PrimeNumber` |
+| Rearrangement | `MoveZerosFront` |
+| Two-dimensional arrays | `TwoDimensionalArray`, `Sumof2DArray`, `ColumnSum`, `SumofprimaryDiagonalElements`, `JaggedArray` |
+| Scenario programs | `MovieTicketsBooking`, `RockPaperScissorGame` |
+| Patterns | [Patterns package](patterns/README.md) |
 
-## 🧪 Assignment track
-Continue to [Array Assignments](../assignments/arrays/README.md) for sorting, searching, min/max, missing-number, and sum/average exercises.
+## Additional array assignments
 
-## ✅ Learning checklist
-- [ ] Access elements using indexes.
-- [ ] Traverse an array with a loop.
-- [ ] Find minimum and maximum values.
-- [ ] Search for a target value.
-- [ ] Work with rows and columns in a 2D array.
-- [ ] Explain why an array has a fixed length.
+The separate [Array Assignments](assignments/README.md) package contains sorting, searching, minimum/maximum, missing-number, and sum/average exercises.
 
-## 💡 Practice advice
-Trace index values on paper before running a program. Test one element, repeated values, ordered values, and boundary positions.
+## Concepts represented
+- Array declaration, initialization, indexing, and traversal
+- One-dimensional, two-dimensional, and jagged arrays
+- Searching, copying, and rearranging elements
+- Loop-based array calculations
 
 [← Repository Home](../../../README.md)
