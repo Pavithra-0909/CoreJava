@@ -1,19 +1,64 @@
-﻿# 🧺 Collections Practice
+# 🧺 Java Collections — Practice
 
-<sub>JAVA COLLECTIONS · LIST-BASED EXAMPLES</sub>
+A topic-wise collection of Java programs demonstrating how to store, access, organize, search, and manage groups of objects using the Collections Framework.
 
-This package currently contains two introductory programs that demonstrate storing and managing groups of objects with Java Lists.
+## Topic-Wise Programs
 
-## Implemented programs
+| Topic | Programs and Practice | Folder |
+|---|---|---|
+| List | List operations and Student Management System | [list](list/) |
+| ArrayList | Second-largest number, second-highest employee salary, and duplicate-student removal | [arraylist](arraylist/) |
+| LinkedList | Train Coach Management | [linkedlist](linkedlist/) |
+| HashSet | HashSet operations and unique student registration | [hashset](hashset/) |
+| Map | HashMap, TreeMap, key-value traversal, and employee-department management | [map](map/) |
+| Cursors | Iterator-based traversal practice | [cursors](cursors/) |
 
-- [ListDemo.java](ListDemo.java) — a focused demonstration of List operations.
-- [StudentManagementSystemUsingList.java](StudentManagementSystemUsingList.java) — a student-management example using a List.
+## Additional Practice Files
 
-## Concepts represented
-- List-based storage
-- Managing multiple objects in one collection
-- Applying a collection to a small management scenario
+| File | Practice Focus |
+|---|---|
+| [CollectionParactice.java](CollectionParactice.java) | Introductory collection practice |
+| [HashTablePractice.java](HashTablePractice.java) | Hashtable operations |
+| [NameComparator.java](NameComparator.java) | Name-based comparison |
+| [PriceComparator.java](PriceComparator.java) | Price-based comparison |
+| [Product.java](Product.java) | Product model used in inventory practice |
+| [ProductInventoryManagement.java](ProductInventoryManagement.java) | Product inventory using collection concepts |
+| [StudentDetails.java](StudentDetails.java) | Student data practice |
+| [StudentList.java](StudentList.java) | Student list operations |
 
-This section documents the examples currently present in the repository; it does not imply that every part of the Collections Framework has been covered.
+## Concepts Practised
 
-[← Repository Home](../../../README.md)
+- Working with collection objects and generic types.
+- Adding, retrieving, updating, and removing elements.
+- Avoiding duplicate entries with Set-based collections.
+- Storing and accessing key-value pairs with Map implementations.
+- Understanding ordering and sorting behaviour.
+- Using Comparator implementations for custom comparisons.
+- Traversing collections with iterators.
+- Applying collections to student, employee, product, and transport scenarios.
+
+## Package Structure
+
+```text
+collections/
+├── arraylist/
+├── cursors/
+├── hashset/
+├── linkedlist/
+├── list/
+├── map/
+├── CollectionParactice.java
+├── HashTablePractice.java
+├── NameComparator.java
+├── PriceComparator.java
+├── Product.java
+├── ProductInventoryManagement.java
+├── StudentDetails.java
+└── StudentList.java
+```
+
+The programs are individual learning exercises. Refer to each Java file for its implementation and execution.
+
+---
+
+[← Back to Core Java Topics](../README.md) · [Repository Home](../../../README.md)
