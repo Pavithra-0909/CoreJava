@@ -1,6 +1,4 @@
-﻿package corejava.collections;
-
-
+﻿package corejava.collections.list;
 
 public class Student
 {

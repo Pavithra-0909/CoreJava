@@ -1,4 +1,4 @@
-package corejava.collections;
+package corejava.collections.list;
 import java.util.*;
 
 public class ListDemo {
